@@ -1,0 +1,8 @@
+mutant	status	best_pose	confidence	Ser111_any	Ser111_carbonylC	contacts4A	contacts5A	n_poses	n_reactive	reactive_fraction	best_reactive_confidence	key_contacts4A	key_contacts5A	ligand_RMSD_to_WT_after_align	attack_angle_Og_C_O_deg	ESM_pLDDT_CA_avg	ESM_pLDDT_pocket_avg
+WT_Diffdock	REACTIVE	rank29_confidence-1.12.sdf	-1.120	2.386	3.508	6	11	100	2	0.020	-1.120	5	10	0.000	21.768	0.908	0.909
+YpfH_H191F_Diffdock	REACTIVE	rank84_confidence-3.20.sdf	-3.200	2.134	2.758	7	12	100	4	0.040	-0.560	7	10	7.634	48.098	0.909	0.913
+YpfH_I115Y_Diffdock	REACTIVE	rank99_confidence-4.39.sdf	-4.390	2.918	4.133	8	13	100	1	0.010	-4.390	7	11	7.186	42.863	0.900	0.896
+YpfH_M232F_Diffdock	REACTIVE	rank28_confidence-0.71.sdf	-0.710	1.725	2.363	8	11	100	3	0.030	-0.520	8	11	7.123	45.161	0.907	0.901
+YpfH_V161F_Diffdock	REACTIVE	rank14_confidence-0.58.sdf	-0.580	1.952	2.367	9	12	100	2	0.020	-0.580	9	11	7.152	55.464	0.907	0.908
+YpfH_V25F_Diffdock	REACTIVE	rank11_confidence-0.13.sdf	-0.130	1.748	2.305	9	11	100	8	0.080	0.060	9	11	6.620	48.532	0.910	0.909
+YpfH_V68F_Diffdock	REACTIVE	rank41_confidence-1.20.sdf	-1.200	2.202	2.202	10	11	100	4	0.040	-0.750	10	11	7.868	86.685	0.908	0.906
