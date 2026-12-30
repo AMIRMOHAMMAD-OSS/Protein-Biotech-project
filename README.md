@@ -22,4 +22,8 @@ The reactive fraction ranged from **1% to 8%** across the six variants. Four exc
 
 ![Reactive fraction for the six variants and wild-type YpfH, labeled WT](figures/project4_figures/bar_reactive_fraction.png)
 
-[Final presentation (PPTX)](protein%20pro%20%281%29.pptx) · [Results table (CSV)](results/mutant_leaderboard_extended_sorted.csv) · [Full comparison (slide 28)](figures/presentation/variant-comparison.png) · [All figures](figures/)
+![Heatmap comparing wild-type YpfH and all six variants across ten metrics](figures/presentation/variant-comparison.png)
+
+*Each column has its own scale. Darker blue indicates a more favorable value within that column.*
+
+[Final presentation (PPTX)](protein%20pro%20%281%29.pptx) · [Results table (CSV)](results/mutant_leaderboard_extended_sorted.csv) · [All figures](figures/)
